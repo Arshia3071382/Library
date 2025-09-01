@@ -1,0 +1,67 @@
+.aboutWrapper{
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  gap: 12rem;
+    
+}
+.contentWrapper{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+   
+}
+.contentWrapper img{
+    max-width: 400px;
+}
+.contentWrapper p{
+    text-align: center;
+    color: #7a7a7a;
+    direction: rtl;
+}
+.aboutCardWrapper{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    flex-basis: auto;
+    margin-top: 3rem;
+}
+.aboutCardWrapper img{
+    max-width: 100px;
+}
+.cardChild{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.authorInfo{
+    width: 70%;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-top: 3rem;
+}
+.titleInfo{
+    text-align: center;
+}
+.titleInfo h2{
+    font-weight: bold;
+}
+.socialIcon{
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.socialIcon img{
+    max-width: 100px ;
+}

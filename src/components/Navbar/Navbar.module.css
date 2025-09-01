@@ -1,0 +1,40 @@
+
+
+.navWrapper{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row-reverse;
+    position: fixed;
+    width: 100%;
+    background-color: aliceblue;
+    box-shadow: 0px 3px 5px #ccc;
+    z-index: 1000;
+    margin-bottom: 10rem;
+    
+}
+
+.navWrapper ul{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    gap: 3rem;
+    cursor: pointer;
+}
+.navWrapper li{
+    opacity: 0.7;
+}
+.navWrapper li:hover{
+    opacity: 1;
+}
+.navWrapper img{
+    width: 200px;
+    max-width: 60%;
+
+}
+.hWrapper{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}

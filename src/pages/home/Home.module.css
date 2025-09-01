@@ -1,0 +1,67 @@
+.homeWrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.articleCard {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+.searchWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 8rem;
+  align-items: center;
+}
+.hWrapper h1 {
+  font-size: 3rem;
+}
+.hWrapper h4 {
+  width: 0;
+  text-wrap: nowrap;
+  font-size: 1rem;
+  color: #6c6b6b;
+  animation: typing 2s steps(30) forwards;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: rtl;
+}
+
+@keyframes typing {
+  from {
+    width: 0ch;
+  }
+  to {
+    width: 26ch;
+  }
+}
+.searchBox {
+  background: white;
+  border-radius: 50px;
+  padding: 0.5rem 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  width: 70%;
+  max-width: 500px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+.searchWrapper input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0.5rem;
+  font-size: 1rem;
+  text-align: right;
+  direction: rtl;
+}
+
+.searchWrapper img {
+  width: 20px;
+  height: 20px;
+  margin-left: 10px;
+}
